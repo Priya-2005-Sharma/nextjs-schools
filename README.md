@@ -13,7 +13,7 @@ This is a mini-project built with Next.js and PostgreSQL to manage school data.
 
 - Next.js (React framework)
 - PostgreSQL database (accessed with `pg`)
-- react-hook-form for form handling
+- React `useState` for form handling
 - formidable for file uploads
 
 ## How to Run Locally
